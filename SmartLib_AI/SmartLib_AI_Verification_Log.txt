@@ -1,0 +1,236 @@
+Created At: 2026-12-06T20:24:30+05:30
+Completed At: 2026-12-06T20:24:46+05:30
+Command exited with code 0.
+
+Command output:
+test_add_and_get_book (test_database.TestDatabaseModule.test_add_and_get_book) ... ok
+test_add_duplicate_isbn_raises (test_database.TestDatabaseModule.test_add_duplicate_isbn_raises) ... ok
+test_delete_book (test_database.TestDatabaseModule.test_delete_book) ... ok
+test_issue_and_return_book (test_database.TestDatabaseModule.test_issue_and_return_book) ... ok
+test_normal_seeding_preserves_existing_data (test_database.TestDatabaseModule.test_normal_seeding_preserves_existing_data) ... ok
+test_reset_and_reseed_with_confirmation_succeeds (test_database.TestDatabaseModule.test_reset_and_reseed_with_confirmation_succeeds) ... ok
+test_reset_and_reseed_without_confirmation_raises (test_database.TestDatabaseModule.test_reset_and_reseed_without_confirmation_raises) ... ok
+test_seed_sample_data (test_database.TestDatabaseModule.test_seed_sample_data) ... ok
+test_update_book (test_database.TestDatabaseModule.test_update_book) ... ok
+test_calculate_hybrid_score (test_recommendations.TestRecommendationEngine.test_calculate_hybrid_score) ... ok
+test_cosine_similarity_identical_vectors (test_recommendations.TestRecommendationEngine.test_cosine_similarity_identical_vectors) ... ok
+test_cosine_similarity_orthogonal_vectors (test_recommendations.TestRecommendationEngine.test_cosine_similarity_orthogonal_vectors) ... ok
+test_cosine_similarity_zero_vector_handling (test_recommendations.TestRecommendationEngine.test_cosine_similarity_zero_vector_handling) ... ok
+test_empty_catalog_handling (test_recommendations.TestRecommendationEngine.test_empty_catalog_handling) ... ok
+test_exclusion_of_reference_book (test_recommendations.TestRecommendationEngine.test_exclusion_of_reference_book) ... ok
+test_jaccard_similarity_disjoint_sets (test_recommendations.TestRecommendationEngine.test_jaccard_similarity_disjoint_sets) ... ok
+test_jaccard_similarity_empty_set_handling (test_recommendations.TestRecommendationEngine.test_jaccard_similarity_empty_set_handling) ... ok
+test_jaccard_similarity_identical_sets (test_recommendations.TestRecommendationEngine.test_jaccard_similarity_identical_sets) ... ok
+test_missing_or_incomplete_metadata (test_recommendations.TestRecommendationEngine.test_missing_or_incomplete_metadata) ... ok
+test_similarity_scores_within_valid_bounds (test_recommendations.TestRecommendationEngine.test_similarity_scores_within_valid_bounds) ... ok
+test_stable_ranking_order (test_recommendations.TestRecommendationEngine.test_stable_ranking_order) ... ok
+test_custom_argument_validity_and_security (test_unit1_logic.TestUnit1LogicModule.test_custom_argument_validity_and_security)
+Test custom argument checker for valid syllogism, fallacy, and unsafe input. ... ok
+test_inference_rule_catalog_validity_and_fallacies (test_unit1_logic.TestUnit1LogicModule.test_inference_rule_catalog_validity_and_fallacies)
+Test that all cataloged inference rules match expected validity. ... ok
+test_inference_rule_modus_ponens_and_tollens (test_unit1_logic.TestUnit1LogicModule.test_inference_rule_modus_ponens_and_tollens)
+Test valid Modus Ponens and Modus Tollens inference rules. ... ok
+test_issue_eligibility_all_true (test_unit1_logic.TestUnit1LogicModule.test_issue_eligibility_all_true) ... ok
+test_issue_eligibility_out_of_stock (test_unit1_logic.TestUnit1LogicModule.test_issue_eligibility_out_of_stock) ... ok
+test_issue_eligibility_with_fine (test_unit1_logic.TestUnit1LogicModule.test_issue_eligibility_with_fine) ... ok
+test_preset_catalog (test_unit1_logic.TestUnit1LogicModule.test_preset_catalog) ... ok
+test_safe_parse_logic_rejects_numeric_constants (test_unit1_logic.TestUnit1LogicModule.test_safe_parse_logic_rejects_numeric_constants)
+Test that numeric constants (int, float) in logic expressions are rejected. ... ok
+test_safe_parse_logic_rejects_string_constants (test_unit1_logic.TestUnit1LogicModule.test_safe_parse_logic_rejects_string_constants)
+Test that string constants in logic expressions are rejected. ... ok
+test_safe_parse_logic_rejects_unsupported_function_arity (test_unit1_logic.TestUnit1LogicModule.test_safe_parse_logic_rejects_unsupported_function_arity)
+Test that invalid argument counts to logic functions are rejected. ... ok
+test_safe_parse_logic_resource_limits (test_unit1_logic.TestUnit1LogicModule.test_safe_parse_logic_resource_limits)
+Test that expression length and nesting depth limits trigger ValueErrors. ... ok
+test_safe_parse_logic_security_rejection_dunder_and_attribute (test_unit1_logic.TestUnit1LogicModule.test_safe_parse_logic_security_rejection_dunder_and_attribute)
+Test that attribute access and dunder lookups are rejected. ... ok
+test_safe_parse_logic_security_rejection_forbidden_tokens (test_unit1_logic.TestUnit1LogicModule.test_safe_parse_logic_security_rejection_forbidden_tokens)
+Test that code injection attempts via forbidden tokens are rejected. ... ok
+test_safe_parse_logic_security_rejection_undeclared_variables (test_unit1_logic.TestUnit1LogicModule.test_safe_parse_logic_security_rejection_undeclared_variables)
+Test that undeclared proposition variables are rejected. ... ok
+test_safe_parse_logic_syntax_error (test_unit1_logic.TestUnit1LogicModule.test_safe_parse_logic_syntax_error)
+Test that malformed syntax is caught and raises ValueError. ... ok
+test_safe_parse_logic_valid_expressions (test_unit1_logic.TestUnit1LogicModule.test_safe_parse_logic_valid_expressions)
+Test that approved Boolean logic expressions parse safely. ... ok
+test_truth_table_generator_contingency (test_unit1_logic.TestUnit1LogicModule.test_truth_table_generator_contingency) ... ok
+test_truth_table_generator_tautology (test_unit1_logic.TestUnit1LogicModule.test_truth_table_generator_tautology) ... ok
+test_addition_principle (test_unit2_combinatorics.TestUnit2Combinatorics.test_addition_principle) ... ok
+test_addition_principle_invalid_raises (test_unit2_combinatorics.TestUnit2Combinatorics.test_addition_principle_invalid_raises) ... ok
+test_binomial_expansion (test_unit2_combinatorics.TestUnit2Combinatorics.test_binomial_expansion) ... ok
+test_combinations_basic (test_unit2_combinatorics.TestUnit2Combinatorics.test_combinations_basic) ... ok
+test_combinations_boundary_and_symmetry (test_unit2_combinatorics.TestUnit2Combinatorics.test_combinations_boundary_and_symmetry) ... ok
+test_combinations_r_greater_than_n_raises (test_unit2_combinatorics.TestUnit2Combinatorics.test_combinations_r_greater_than_n_raises) ... ok
+test_factorial_negative_raises (test_unit2_combinatorics.TestUnit2Combinatorics.test_factorial_negative_raises) ... ok
+test_factorial_non_integer_raises (test_unit2_combinatorics.TestUnit2Combinatorics.test_factorial_non_integer_raises) ... ok
+test_factorial_valid (test_unit2_combinatorics.TestUnit2Combinatorics.test_factorial_valid) ... ok
+test_induction_powers_of_two (test_unit2_combinatorics.TestUnit2Combinatorics.test_induction_powers_of_two) ... ok
+test_induction_sum_integers (test_unit2_combinatorics.TestUnit2Combinatorics.test_induction_sum_integers) ... ok
+test_induction_sum_squares (test_unit2_combinatorics.TestUnit2Combinatorics.test_induction_sum_squares) ... ok
+test_multiplication_principle (test_unit2_combinatorics.TestUnit2Combinatorics.test_multiplication_principle) ... ok
+test_multiplication_principle_empty_input (test_unit2_combinatorics.TestUnit2Combinatorics.test_multiplication_principle_empty_input) ... ok
+test_multiplication_principle_invalid_types_raises (test_unit2_combinatorics.TestUnit2Combinatorics.test_multiplication_principle_invalid_types_raises) ... ok
+test_multiplication_principle_negative_stage_raises (test_unit2_combinatorics.TestUnit2Combinatorics.test_multiplication_principle_negative_stage_raises) ... ok
+test_multiplication_principle_single_stage (test_unit2_combinatorics.TestUnit2Combinatorics.test_multiplication_principle_single_stage) ... ok
+test_multiplication_principle_zero_sized_stage (test_unit2_combinatorics.TestUnit2Combinatorics.test_multiplication_principle_zero_sized_stage) ... ok
+test_pascals_triangle (test_unit2_combinatorics.TestUnit2Combinatorics.test_pascals_triangle) ... ok
+test_permutations_basic (test_unit2_combinatorics.TestUnit2Combinatorics.test_permutations_basic) ... ok
+test_permutations_boundary_cases (test_unit2_combinatorics.TestUnit2Combinatorics.test_permutations_boundary_cases) ... ok
+test_permutations_negative_raises (test_unit2_combinatorics.TestUnit2Combinatorics.test_permutations_negative_raises) ... ok
+test_permutations_r_greater_than_n_raises (test_unit2_combinatorics.TestUnit2Combinatorics.test_permutations_r_greater_than_n_raises) ... ok
+test_pigeonhole_basic_collision (test_unit2_combinatorics.TestUnit2Combinatorics.test_pigeonhole_basic_collision) ... ok
+test_pigeonhole_generalized (test_unit2_combinatorics.TestUnit2Combinatorics.test_pigeonhole_generalized) ... ok
+test_pigeonhole_invalid_inputs (test_unit2_combinatorics.TestUnit2Combinatorics.test_pigeonhole_invalid_inputs) ... ok
+test_well_ordering_principle_rejects_empty_and_negative (test_unit2_combinatorics.TestUnit2Combinatorics.test_well_ordering_principle_rejects_empty_and_negative) ... ok
+test_well_ordering_principle_valid_subset (test_unit2_combinatorics.TestUnit2Combinatorics.test_well_ordering_principle_valid_subset) ... ok
+test_wop_library_presets (test_unit2_combinatorics.TestUnit2Combinatorics.test_wop_library_presets) ... ok
+test_cartesian_product (test_unit3_relations.TestUnit3Relations.test_cartesian_product) ... ok
+test_empty_relation_on_finite_set (test_unit3_relations.TestUnit3Relations.test_empty_relation_on_finite_set) ... ok
+test_empty_underlying_set (test_unit3_relations.TestUnit3Relations.test_empty_underlying_set) ... ok
+test_equivalence_relation_invalid (test_unit3_relations.TestUnit3Relations.test_equivalence_relation_invalid) ... ok
+test_equivalence_relation_valid (test_unit3_relations.TestUnit3Relations.test_equivalence_relation_valid) ... ok
+test_function_bijective (test_unit3_relations.TestUnit3Relations.test_function_bijective) ... ok
+test_function_composition_valid_and_invalid (test_unit3_relations.TestUnit3Relations.test_function_composition_valid_and_invalid) ... ok
+test_function_injective_not_surjective (test_unit3_relations.TestUnit3Relations.test_function_injective_not_surjective) ... ok
+test_function_surjective_not_injective (test_unit3_relations.TestUnit3Relations.test_function_surjective_not_injective) ... ok
+test_hasse_invalid_poset_raises (test_unit3_relations.TestUnit3Relations.test_hasse_invalid_poset_raises) ... ok
+test_invalid_function_multiple_outputs (test_unit3_relations.TestUnit3Relations.test_invalid_function_multiple_outputs) ... ok
+test_inverse_function_bijective_and_non_bijective (test_unit3_relations.TestUnit3Relations.test_inverse_function_bijective_and_non_bijective) ... ok
+test_malformed_relation_pair_length_raises (test_unit3_relations.TestUnit3Relations.test_malformed_relation_pair_length_raises) ... ok
+test_partial_order_divisibility_poset (test_unit3_relations.TestUnit3Relations.test_partial_order_divisibility_poset) ... ok
+test_properties_antisymmetric (test_unit3_relations.TestUnit3Relations.test_properties_antisymmetric) ... ok
+test_properties_reflexive_and_irreflexive (test_unit3_relations.TestUnit3Relations.test_properties_reflexive_and_irreflexive) ... ok
+test_properties_symmetric (test_unit3_relations.TestUnit3Relations.test_properties_symmetric) ... ok
+test_properties_transitive (test_unit3_relations.TestUnit3Relations.test_properties_transitive) ... ok
+test_relation_matrix (test_unit3_relations.TestUnit3Relations.test_relation_matrix) ... ok
+test_unknown_first_element_raises (test_unit3_relations.TestUnit3Relations.test_unknown_first_element_raises) ... ok
+test_unknown_second_element_raises (test_unit3_relations.TestUnit3Relations.test_unknown_second_element_raises) ... ok
+test_valid_antisymmetric_relation (test_unit3_relations.TestUnit3Relations.test_valid_antisymmetric_relation) ... ok
+test_valid_reflexive_relation (test_unit3_relations.TestUnit3Relations.test_valid_reflexive_relation) ... ok
+test_valid_symmetric_relation (test_unit3_relations.TestUnit3Relations.test_valid_symmetric_relation) ... ok
+test_valid_transitive_relation (test_unit3_relations.TestUnit3Relations.test_valid_transitive_relation) ... ok
+test_first_order_arithmetic (test_unit4_recurrence.TestUnit4Recurrence.test_first_order_arithmetic) ... ok
+test_first_order_constant_sequence_boundary (test_unit4_recurrence.TestUnit4Recurrence.test_first_order_constant_sequence_boundary)
+Test boundary case when c=1, d=0 (stationary constant sequence a_n = a_0). ... ok
+test_first_order_homogeneous_geometric (test_unit4_recurrence.TestUnit4Recurrence.test_first_order_homogeneous_geometric) ... ok
+test_first_order_invalid_num_terms_raises (test_unit4_recurrence.TestUnit4Recurrence.test_first_order_invalid_num_terms_raises) ... ok
+test_first_order_non_homogeneous (test_unit4_recurrence.TestUnit4Recurrence.test_first_order_non_homogeneous) ... ok
+test_library_presets (test_unit4_recurrence.TestUnit4Recurrence.test_library_presets) ... ok
+test_live_library_workflow_scenarios (test_unit4_recurrence.TestUnit4Recurrence.test_live_library_workflow_scenarios) ... ok
+test_second_order_complex_roots (test_unit4_recurrence.TestUnit4Recurrence.test_second_order_complex_roots) ... ok
+test_second_order_distinct_real_roots_fibonacci (test_unit4_recurrence.TestUnit4Recurrence.test_second_order_distinct_real_roots_fibonacci) ... ok
+test_second_order_distinct_real_roots_general (test_unit4_recurrence.TestUnit4Recurrence.test_second_order_distinct_real_roots_general) ... ok
+test_second_order_invalid_inputs (test_unit4_recurrence.TestUnit4Recurrence.test_second_order_invalid_inputs) ... ok
+test_second_order_repeated_root (test_unit4_recurrence.TestUnit4Recurrence.test_second_order_repeated_root) ... ok
+test_second_order_zero_coefficients_boundary (test_unit4_recurrence.TestUnit4Recurrence.test_second_order_zero_coefficients_boundary)
+Test boundary case when c1=0, c2=0 (repeated root r=0). ... ok
+test_bfs_traversal (test_unit5_graph_theory.TestUnit5GraphTheory.test_bfs_traversal)
+Test BFS traversal order and coverage. ... ok
+test_blocks_block_graph_and_cutpoint_graph (test_unit5_graph_theory.TestUnit5GraphTheory.test_blocks_block_graph_and_cutpoint_graph)
+Test biconnected blocks, block graph B(G), cut-point graph C(G), and BC(G). ... ok
+test_blocks_directed_graph_raises_and_empty_ok (test_unit5_graph_theory.TestUnit5GraphTheory.test_blocks_directed_graph_raises_and_empty_ok)
+Directed graphs raise ValueError; empty undirected graph returns 0 blocks. ... ok
+test_create_and_analyze_directed_graph (test_unit5_graph_theory.TestUnit5GraphTheory.test_create_and_analyze_directed_graph)
+Test directed graph construction, in/out degrees, and handshaking. ... ok
+test_create_and_analyze_undirected_graph (test_unit5_graph_theory.TestUnit5GraphTheory.test_create_and_analyze_undirected_graph)
+Test undirected graph construction, handshaking lemma, and connectivity. ... ok
+test_dfs_traversal (test_unit5_graph_theory.TestUnit5GraphTheory.test_dfs_traversal)
+Test DFS traversal order and tree edges. ... ok
+test_dijkstra_shortest_path (test_unit5_graph_theory.TestUnit5GraphTheory.test_dijkstra_shortest_path)
+Test shortest path computation using Dijkstra's algorithm. ... ok
+test_dijkstra_unreachable_target (test_unit5_graph_theory.TestUnit5GraphTheory.test_dijkstra_unreachable_target)
+Test Dijkstra handling when target is disconnected. ... ok
+test_graph_algorithms_empty_graph (test_unit5_graph_theory.TestUnit5GraphTheory.test_graph_algorithms_empty_graph)
+Test graph analysis on empty graph G = (V=[], E=[]). ... ok
+test_graph_algorithms_single_vertex (test_unit5_graph_theory.TestUnit5GraphTheory.test_graph_algorithms_single_vertex)
+Test BFS, DFS, Dijkstra, and MST on single-vertex graph V={'A'}, E=[] ... ok
+test_graph_construction_missing_vertex_raises_exact_message (test_unit5_graph_theory.TestUnit5GraphTheory.test_graph_construction_missing_vertex_raises_exact_message)
+Test that missing/unregistered vertices raise ValueError with exact diagnostic. ... ok
+test_graph_construction_with_compound_vertex_names (test_unit5_graph_theory.TestUnit5GraphTheory.test_graph_construction_with_compound_vertex_names)
+Test building and analyzing graph when vertex names contain hyphens. ... ok
+test_graph_validation_negative_edge_weight_raises_in_dijkstra (test_unit5_graph_theory.TestUnit5GraphTheory.test_graph_validation_negative_edge_weight_raises_in_dijkstra)
+Test that negative edge weights are rejected by Dijkstra's algorithm. ... ok
+test_graph_validation_unknown_vertex_raises (test_unit5_graph_theory.TestUnit5GraphTheory.test_graph_validation_unknown_vertex_raises)
+Test that edges containing undefined vertices raise ValueError. ... ok
+test_huffman_coding_empty_string_raises (test_unit5_graph_theory.TestUnit5GraphTheory.test_huffman_coding_empty_string_raises)
+Test that empty string input raises ValueError. ... ok
+test_huffman_coding_single_character (test_unit5_graph_theory.TestUnit5GraphTheory.test_huffman_coding_single_character)
+Test Huffman coding edge case with identical repeated characters. ... ok
+test_huffman_coding_typical_text (test_unit5_graph_theory.TestUnit5GraphTheory.test_huffman_coding_typical_text)
+Test Huffman coding prefix-free property, reversibility, and compression. ... ok
+test_library_graph_presets_and_drawing (test_unit5_graph_theory.TestUnit5GraphTheory.test_library_graph_presets_and_drawing)
+Test catalog presets and Matplotlib graph visualization rendering. ... ok
+test_minimum_spanning_tree (test_unit5_graph_theory.TestUnit5GraphTheory.test_minimum_spanning_tree)
+Test MST construction for connected graph. ... ok
+test_minimum_spanning_tree_directed_raises (test_unit5_graph_theory.TestUnit5GraphTheory.test_minimum_spanning_tree_directed_raises)
+Test that MST on a directed graph raises ValueError. ... ok
+test_parse_edge_input_bidirectional_delimiter_precedence (test_unit5_graph_theory.TestUnit5GraphTheory.test_parse_edge_input_bidirectional_delimiter_precedence)
+Test that '<->' delimiter takes precedence over '->' and does not corrupt endpoints. ... ok
+test_parse_edge_input_formats (test_unit5_graph_theory.TestUnit5GraphTheory.test_parse_edge_input_formats)
+Test parsing of edge strings across multiple supported delimiter formats. ... ok
+test_parse_edge_input_invalid_raises (test_unit5_graph_theory.TestUnit5GraphTheory.test_parse_edge_input_invalid_raises)
+Test that malformed edge specifications raise ValueError. ... ok
+test_convexity_quartic_global_psd_and_security (test_unit6_optimization.TestUnit6Optimization.test_convexity_quartic_global_psd_and_security)
+Test higher-order convex x**4 + y**4 and security rejection. ... ok
+test_convexity_strictly_concave_and_nonconvex (test_unit6_optimization.TestUnit6Optimization.test_convexity_strictly_concave_and_nonconvex)
+Test strictly concave (-x^2 - y^2), non-convex saddle (x^2 - y^2), and cubic. ... ok
+test_convexity_strictly_convex_quadratic (test_unit6_optimization.TestUnit6Optimization.test_convexity_strictly_convex_quadratic)
+Strictly convex quadratic has H > 0 globally. ... ok
+test_gradient_descent_convergence (test_unit6_optimization.TestUnit6Optimization.test_gradient_descent_convergence)
+Test that Gradient Descent successfully converges to the minimum of a paraboloid. ... ok
+test_gradient_descent_divergence_large_step (test_unit6_optimization.TestUnit6Optimization.test_gradient_descent_divergence_large_step)
+Test divergence detection when learning rate is excessively large. ... ok
+test_gradient_descent_invalid_learning_rate_raises (test_unit6_optimization.TestUnit6Optimization.test_gradient_descent_invalid_learning_rate_raises)
+Test that non-positive learning rate raises ValueError. ... ok
+test_gradient_descent_max_iter_termination (test_unit6_optimization.TestUnit6Optimization.test_gradient_descent_max_iter_termination)
+Test termination with status max_iter_reached when max iterations are exceeded. ... ok
+test_hessian_determinant_zero_inconclusive (test_unit6_optimization.TestUnit6Optimization.test_hessian_determinant_zero_inconclusive)
+Test Second Derivative Test classification when Hessian determinant D = 0. ... ok
+test_hessian_local_maximum (test_unit6_optimization.TestUnit6Optimization.test_hessian_local_maximum)
+Test Hessian and classification of a concave paraboloid (Local Maximum). ... ok
+test_hessian_local_minimum (test_unit6_optimization.TestUnit6Optimization.test_hessian_local_minimum)
+Test Hessian and classification of a convex paraboloid (Local Minimum). ... ok
+test_hessian_saddle_point (test_unit6_optimization.TestUnit6Optimization.test_hessian_saddle_point)
+Test Hessian and classification of a hyperbolic paraboloid (Saddle Point). ... ok
+test_lagrange_multipliers_simple (test_unit6_optimization.TestUnit6Optimization.test_lagrange_multipliers_simple)
+Test constrained optimization: maximize x*y subject to x + y = 10. ... ok
+test_optimization_presets_and_contour_plot (test_unit6_optimization.TestUnit6Optimization.test_optimization_presets_and_contour_plot)
+Test preset retrieval and Matplotlib contour generation. ... ok
+test_partial_derivatives_and_gradient_at_point (test_unit6_optimization.TestUnit6Optimization.test_partial_derivatives_and_gradient_at_point)
+Test symbolic gradient and numerical evaluation at a point. ... ok
+test_partial_derivatives_empty_string_raises (test_unit6_optimization.TestUnit6Optimization.test_partial_derivatives_empty_string_raises)
+Test that empty string raises ValueError. ... ok
+test_partial_derivatives_invalid_expression_raises (test_unit6_optimization.TestUnit6Optimization.test_partial_derivatives_invalid_expression_raises)
+Test that malformed mathematical expression raises ValueError. ... ok
+test_safe_parse_math_computed_exponent_validation (test_unit6_optimization.TestUnit6Optimization.test_safe_parse_math_computed_exponent_validation)
+Test validation of computed numeric exponents (expressions in exponent position). ... ok
+test_safe_parse_math_rejects_boolean_constants (test_unit6_optimization.TestUnit6Optimization.test_safe_parse_math_rejects_boolean_constants)
+Test that Boolean values (True, False) are rejected in math expressions. ... ok
+test_safe_parse_math_rejects_deeply_nested_expressions (test_unit6_optimization.TestUnit6Optimization.test_safe_parse_math_rejects_deeply_nested_expressions)
+Test that expressions exceeding maximum nesting depth are rejected. ... ok
+test_safe_parse_math_rejects_excessive_numeric_magnitude (test_unit6_optimization.TestUnit6Optimization.test_safe_parse_math_rejects_excessive_numeric_magnitude)
+Test that excessively large numeric constants are rejected. ... ok
+test_safe_parse_math_rejects_expression_length_limits (test_unit6_optimization.TestUnit6Optimization.test_safe_parse_math_rejects_expression_length_limits)
+Test that expression length limits are enforced. ... ok
+test_safe_parse_math_rejects_string_constants (test_unit6_optimization.TestUnit6Optimization.test_safe_parse_math_rejects_string_constants)
+Test that string literals are rejected in math expressions. ... ok
+test_safe_parse_math_rejects_unsupported_function_argument_counts (test_unit6_optimization.TestUnit6Optimization.test_safe_parse_math_rejects_unsupported_function_argument_counts)
+Test that functions called with incorrect arities are rejected. ... ok
+test_safe_parse_math_rejects_very_large_exponents (test_unit6_optimization.TestUnit6Optimization.test_safe_parse_math_rejects_very_large_exponents)
+Test that large exponents exceeding resource limits are rejected. ... ok
+test_safe_parse_math_security_rejection_dunder_and_attribute (test_unit6_optimization.TestUnit6Optimization.test_safe_parse_math_security_rejection_dunder_and_attribute)
+Test that attribute access and method calls are rejected. ... ok
+test_safe_parse_math_security_rejection_forbidden_tokens (test_unit6_optimization.TestUnit6Optimization.test_safe_parse_math_security_rejection_forbidden_tokens)
+Test that code execution attempts via forbidden tokens are blocked. ... ok
+test_safe_parse_math_security_rejection_unauthorized_functions (test_unit6_optimization.TestUnit6Optimization.test_safe_parse_math_security_rejection_unauthorized_functions)
+Test that non-whitelisted function calls are blocked. ... ok
+test_safe_parse_math_security_rejection_undeclared_variables (test_unit6_optimization.TestUnit6Optimization.test_safe_parse_math_security_rejection_undeclared_variables)
+Test that undeclared variables are rejected. ... ok
+test_safe_parse_math_syntax_error (test_unit6_optimization.TestUnit6Optimization.test_safe_parse_math_syntax_error)
+Test that syntax errors raise ValueError. ... ok
+test_safe_parse_math_valid_functions_and_constants (test_unit6_optimization.TestUnit6Optimization.test_safe_parse_math_valid_functions_and_constants)
+Test safe parsing with allowed mathematical functions and constants. ... ok
+
+----------------------------------------------------------------------
+Ran 159 tests in 1.280s
+
+OK
