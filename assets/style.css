@@ -1,0 +1,312 @@
+/* SmartLib AI - Dark Obsidian Design System & Theme
+   Institution: GM University, Davanagere
+   Course: Discrete Structures for Computing (UE25CS2301)
+*/
+
+:root {
+    --primary: #3B82F6;
+    --primary-dark: #05070D;
+    --accent: #60A5FA;
+    --gold: #FCD34D;
+    --success: #10B981;
+    --warning: #F59E0B;
+    --danger: #EF4444;
+    --surface: #0F172A;
+    --surface-elevated: #111827;
+    --card-border: rgba(148, 163, 184, 0.22);
+    --text-primary: #F8FAFC;
+    --text-secondary: #94A3B8;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@keyframes fadeSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes shimmerFlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Global True-Black / Obsidian Background */
+.stApp,
+[data-testid="stAppViewContainer"] {
+    background-color: #05070D !important;
+    color: #F8FAFC !important;
+}
+
+[data-testid="stHeader"] {
+    background-color: rgba(5, 7, 13, 0.88) !important;
+    backdrop-filter: blur(10px);
+}
+
+.block-container {
+    padding-top: 1.35rem;
+    padding-bottom: 2.5rem;
+    animation: fadeSlideUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Dark Obsidian Sidebar */
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #070A12 0%, #0B1120 100%) !important;
+    border-right: 1px solid rgba(148, 163, 184, 0.16) !important;
+}
+
+[data-testid="stSidebar"] * {
+    color: #E2E8F0;
+}
+
+[data-testid="stSidebarNav"] a {
+    border-radius: 8px;
+    margin: 2px 6px;
+    color: #E2E8F0 !important;
+    transition: background-color 0.15s ease, transform 0.12s ease;
+}
+
+[data-testid="stSidebarNav"] a:hover {
+    background-color: rgba(59, 130, 246, 0.16) !important;
+    transform: translateX(2px);
+}
+
+[data-testid="stSidebarNav"] a[aria-current="page"] {
+    background: linear-gradient(90deg, rgba(37, 99, 235, 0.28), rgba(59, 130, 246, 0.12)) !important;
+    border: 1px solid rgba(96, 165, 250, 0.35);
+    color: #FFFFFF !important;
+}
+
+/* Native Streamlit Metric Cards */
+[data-testid="stMetric"] {
+    background: linear-gradient(155deg, rgba(15, 23, 42, 0.92), rgba(10, 15, 28, 0.96));
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(148, 163, 184, 0.22);
+    border-radius: 14px;
+    padding: 0.9rem 1.05rem;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, border-color 0.2s ease;
+    animation: fadeSlideUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+[data-testid="stMetric"]:hover {
+    transform: perspective(700px) translateY(-4px) rotateX(2deg);
+    box-shadow: 0 14px 30px rgba(37, 99, 235, 0.22);
+    border-color: #60A5FA;
+}
+
+[data-testid="stMetricLabel"] {
+    font-weight: 700 !important;
+    color: #94A3B8 !important;
+    font-size: 0.78rem !important;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+[data-testid="stMetricValue"] {
+    font-weight: 800 !important;
+    color: #F8FAFC !important;
+}
+
+/* Modern Dark Tab Bar */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 6px;
+    background-color: #0B1120;
+    padding: 5px;
+    border-radius: 10px;
+    border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.stTabs [data-baseweb="tab"] {
+    border-radius: 8px;
+    padding: 7px 14px;
+    font-weight: 600;
+    color: #94A3B8;
+    transition: all 0.15s ease;
+}
+
+.stTabs [aria-selected="true"] {
+    background-color: #1E293B !important;
+    color: #F8FAFC !important;
+    border: 1px solid rgba(96, 165, 250, 0.35);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Primary Buttons */
+.stButton > button[kind="primary"] {
+    background: linear-gradient(135deg, #1D4ED8 0%, #3B82F6 100%);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
+    transition: transform 0.12s ease, box-shadow 0.15s ease;
+}
+
+.stButton > button[kind="primary"]:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(59, 130, 246, 0.45);
+}
+
+/* Header branding card */
+.gmu-header {
+    background: linear-gradient(125deg, #070A12 0%, #172554 48%, #1E3A8A 82%, #090D16 100%);
+    background-size: 200% 200%;
+    animation: shimmerFlow 12s ease infinite, fadeSlideUp 0.5s ease both;
+    color: #FFFFFF;
+    padding: 1.55rem 2rem;
+    border-radius: 16px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    border: 1px solid rgba(96, 165, 250, 0.22);
+}
+
+.gmu-title {
+    font-size: 1.95rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin: 0;
+    color: #FFFFFF;
+}
+
+.gmu-subtitle {
+    font-size: 0.95rem;
+    color: #CBD5E1;
+    margin-top: 0.3rem;
+    font-weight: 400;
+}
+
+.gmu-tag {
+    display: inline-block;
+    background: rgba(245, 158, 11, 0.14);
+    border: 1px solid rgba(252, 211, 77, 0.35);
+    padding: 0.24rem 0.72rem;
+    border-radius: 9999px;
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: #FCD34D;
+    margin-top: 0.65rem;
+    letter-spacing: 0.02em;
+}
+
+/* Dark Metric & Roadmap Cards */
+.stat-card {
+    background: #0F172A;
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 1rem 1.25rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.45);
+}
+
+.unit-road-card {
+    border-left: 4px solid #10B981;
+    padding: 0.7rem 0.95rem;
+    margin-bottom: 0.6rem;
+    background: #0F172A;
+    border-top: 1px solid var(--card-border);
+    border-right: 1px solid var(--card-border);
+    border-bottom: 1px solid var(--card-border);
+    border-radius: 10px;
+    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, border-color 0.2s ease;
+    animation: fadeSlideUp 0.55s ease both;
+}
+
+.unit-road-card:hover {
+    transform: perspective(700px) translateX(4px) translateY(-2px);
+    box-shadow: 0 10px 24px rgba(37, 99, 235, 0.2);
+    border-color: #60A5FA;
+}
+
+/* Dark Recommendation Cards */
+.rec-card {
+    background: #0F172A;
+    border: 1px solid var(--card-border);
+    border-top: 4px solid #3B82F6;
+    border-radius: 12px;
+    padding: 1rem 1.1rem;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+    height: 100%;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.rec-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 26px rgba(59, 130, 246, 0.22);
+    border-color: #60A5FA;
+}
+
+/* Dark Proposition Cards */
+.prop-card {
+    background: #0F172A;
+    border-radius: 10px;
+    padding: 0.85rem 1rem;
+    margin-bottom: 0.75rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.prop-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.45);
+}
+
+/* Math callout container */
+.math-card {
+    background: #0F172A;
+    border-left: 4px solid var(--accent);
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+    margin: 1rem 0;
+    border-top: 1px solid var(--card-border);
+    border-right: 1px solid var(--card-border);
+    border-bottom: 1px solid var(--card-border);
+}
+
+.math-badge {
+    display: inline-block;
+    padding: 0.18rem 0.55rem;
+    border-radius: 9999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.math-badge-true {
+    background: rgba(16, 185, 129, 0.16);
+    color: #34D399;
+    border: 1px solid rgba(52, 211, 153, 0.35);
+}
+
+.math-badge-false {
+    background: rgba(239, 68, 68, 0.16);
+    color: #F87171;
+    border: 1px solid rgba(248, 113, 113, 0.35);
+}
+
+[data-testid="stDataFrame"] {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+@supports (animation-timeline: view()) {
+    .unit-road-card, .rec-card, [data-testid="stDataFrame"] {
+        animation: fadeSlideUp linear both;
+        animation-timeline: view();
+        animation-range: entry 0% cover 25%;
+    }
+}
